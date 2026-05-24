@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Anniversary 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="heart-bg">
+
+  <div class="hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>💓</span>
+</div>
+
+<div class="container">
+
+  <h1 id="typing"></h1>
+
+  <div class="date">27 May 2025</div>
+  <div id="loveCounter"></div>
+  <audio autoplay loop>
+    <source src="music/soft-piano.mp3">
+</audio>
+
+
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <p>
+    This is a small space I made just for us — to keep our memories alive,
+    to relive every moment, every laugh, every silence, and everything that turned into “us”.
+  </p>
+  <br>
+  <br>
+  <br>
+  <br>
+
+  <button onclick="location.href='first-convo.html'">Our First Conversation</button>
+  <button onclick="location.href='first-date.html'">Our First Date</button>
+  <button onclick="location.href='memories.html'">Best Memories</button>
+  <button onclick="location.href='reasons.html'">
+Reasons I Love You 💖
+</button>
+<button onclick="location.href='special.html'">
+Why You’re Special 💖
+</button>
+<button onclick="location.href='ending.html'">
+Final Message 💖
+</button>
+</div>
+<div class="slider">
+
+    <div class="slide-track">
+
+        <img src="images/pic1.jpeg" alt="">
+        <img src="images/pic2.jpeg" alt="">
+        <img src="images/pic3 (3).jpeg" alt="">
+        <img src="images/pic4.jpeg" alt="">
+        <img src="images/pic5.jpeg" alt="">
+        <img src="images/pic6 (2).jpeg" alt="">
+        <img src="images/pic7 (2).jpeg" alt="">
+        <img src="images/pic8 (2).jpeg" alt="">
+        <img src="images/pic9.jpeg" alt="">
+        <!-- duplicate images for smooth infinite loop -->
+
+        <img src="images/pic1.jpeg" alt="">
+        <img src="images/pic2.jpeg" alt="">
+        <img src="images/pic3 (3).jpeg" alt="">
+        <img src="images/pic4.jpeg" alt="">
+        <img src="images/pic5.jpeg" alt="">
+        <img src="images/pic6 (2).jpeg" alt="">
+        <img src="images/pic7 (2).jpeg" alt="">
+        <img src="images/pic8 (2).jpeg" alt="">
+        <img src="images/pic9.jpeg" alt="">
+    </div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+
+</div>
+
+<div class="secret-message">
+
+    <button onclick="showSecretMessage()">
+        Click For A Secret Message 💌
+    </button>
+
+    <p id="secretText"></p>
+
+</div>
+
+<br>
+
+<div class="note">
+  <p>
+    I know this isn’t very fancy, and honestly I had planned to build a more high-tech, beautiful website.  
+    But I didn’t really get the time, so this is what I created instead.  
+    But I made this with my whole heart. And musicNext time i'll create something more amazing. 
+  </p>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music/soft-piano.mp3" type="audio/mp3">
+</audio>
+
+<script>
+document.addEventListener("click", function () {
+    document.getElementById("bgMusic").play();
+}, { once: true });
+</script>
+
+
+<p id="secretEgg" onclick="showEggMessage()">
+🌸
+</p>
+
+<p id="eggMessage"></p>
+</body>
+</html>

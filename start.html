@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>💖 Quick Question</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>💓</span>
+</div>
+
+
+<div class="love-question">
+
+    <h2>Do you love me? 💖</h2>
+
+    <button onclick="document.getElementById('loveMessage').innerHTML='I love you too baby 💖'">
+        Yes
+    </button>
+
+    <button onclick="document.getElementById('loveMessage').innerHTML='Vapas jaao and click YES 😭 how dare you say no'">
+        No
+    </button>
+
+    <p id="loveMessage"></p>
+
+</div>
+
+<div class="video-question">
+
+    <h2>Wanna watch a video? 🎥</h2>
+
+    <button onclick="document.getElementById('videoContainer').style.display='block'">
+        Yes
+    </button>
+
+    <button onclick="document.getElementById('videoContainer').style.display='block'">
+        Why not
+    </button>
+
+    
+</div>
+
+</div>
+
+<div class="video-wrapper">
+
+    <span class="heart">💖</span>
+
+    <video width="350" controls>
+        <source src="videos/memory.mp4" type="video/mp4">
+    </video>
+
+    <span class="heart">💖</span>
+
+</div>
+<div class="next-page">
+    <button onclick="location.href='index.html'">
+        click me to move on further 💖
+    </button>
+</div>
+
+<br>
+<br>
+<br>
+
+<script>
+  function goToHome() {
+    window.location.href = "index.html";
+  }
+</script>
+
+
+<audio id="bgMusic" loop>
+    <source src="music/soft-piano.mp3" type="audio/mp3">
+</audio>
+
+</div>
+</body>
+</html>
